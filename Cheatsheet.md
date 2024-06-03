@@ -54,7 +54,7 @@ void main() {
 
 Mermaid Flowchart
 
-```Mermaid
+```mermaid
 graph TD;
     A-->B;
     A-->C;
@@ -62,7 +62,7 @@ graph TD;
 
 Mermaid Class Diagram
 
-```Mermaid
+```mermaid
 classDiagram
 Class01 <|-- AveryLongClass : Cool
 Class03 *-- Class04
@@ -81,7 +81,7 @@ Class08 <--> C2: Cool label
 
 Mermaid Git Flow
 
-```Mermaid
+```mermaid
   gitGraph
        commit
        commit
@@ -96,7 +96,7 @@ Mermaid Git Flow
 
 Mermaid Gantt Chart
 
-```Mermaid
+```mermaid
 gantt
 dateFormat  YYYY-MM-DD
 title Adding GANTT diagram to mermaid
