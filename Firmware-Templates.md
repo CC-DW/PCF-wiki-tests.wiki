@@ -64,7 +64,7 @@ Once the relevant firmware repository has been created and cloned to your PC, th
 4. Open the microcontroller specific config header found in `<Firmware Number>\src\pcf_config\<MCU Number>.h`
 
 5. Update the following details under `FIRMWARE INFORMATION`
-    - `PCF_LIBRARY_DEPENDENCY_VERSION` - Enter the latest PCF version compatible with your microcontroller using the [PCF Compatibility Matrix](https://github.com/CC-DW/PCF-wiki-tests/wiki/Compatibiltiy-Matrix) as reference.
+    - `PCF_LIBRARY_DEPENDENCY_VERSION` - Enter the latest PCF version compatible with your microcontroller using the [PCF Compatibility Matrix](https://github.com/CC-DW/PCF-wiki-tests/wiki/Compatibility-Matrix) as reference.
     - `FIRMWARE_NUMBER` - Enter the MRP firmware part number.
     - `FIRMWARE_DESCRIPTION` - Enter the firmware description as entered when creating the git repository.
     - `FIRMWARE_IS_PRE_PRODUCTION` - Set to `TRUE` or `FALSE` accordingly.
