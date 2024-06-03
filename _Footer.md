@@ -1,1 +1,1 @@
-Sample Footer
+Cursor Controls PCF Documentation | [Firmware Templates](https://github.com/CC-DW/PCF-wiki-tests/wiki/Firmware-Templates) | [Jira](https://cursorcontrols.atlassian.net/jira/software/c/projects/PCF/boards/6/timeline) | [Confluence](https://cursorcontrols.atlassian.net/wiki/spaces/PCF/overview)
