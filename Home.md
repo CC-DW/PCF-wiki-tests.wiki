@@ -1,10 +1,11 @@
-Sample home page for wiki.
+Home page for wiki, preamble to be populated post discussion or by CG/KH.
 
 
-
+# Architecture Overview
 ```mermaid
 graph TD;
-    Porable C Framework-->Host Communication Layer;
-    Porable C Framework-->Platform Abstraction Layer;
-    Porable C Framework-->Model Object Layer
+    PCF(Porable C Framework)-->HCL(Host Communication Layer);
+    PCF(Porable C Framework)-->PAL(Platform Abstraction Layer);
+    PCF(Porable C Framework)-->MOL(Model Object Layer)
+
 ```
