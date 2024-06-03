@@ -56,8 +56,8 @@ Once the relevant firmware repository has been created and cloned to your PC, th
 
 2. Open the newly created firmware repository using the relevant IDE and rename the project in line with your firmware number.
 
-    > [!NOTE]
-    > The project name should be the firmware number only and should not contain the firmware revision or description.
+> [!NOTE]
+> The project name should be the firmware number only and should not contain the firmware revision or description.
 
 3. Save the project and, using your prefered IDE or text editor, open the project folder.
 
@@ -70,8 +70,8 @@ Once the relevant firmware repository has been created and cloned to your PC, th
     - `FIRMWARE_IS_PRE_PRODUCTION` - Set to `TRUE` or `FALSE` accordingly.
 
 7. Update the firmware version number fields in accorance with the current firmware revision.
-    > [!NOTE]
-    > Different fields will be made avaialble or unavailable based on the value of `FIRMWARE_IS_PRE_PRODUCTION', all fields not masked by the ifdef must be completed.
+> [!NOTE]
+> Different fields will be made avaialble or unavailable based on the value of `FIRMWARE_IS_PRE_PRODUCTION', all fields not masked by the ifdef must be completed.
 
 8. Save all changes and confirm that the firmware builds using the relevant IDE.
 
