@@ -8,11 +8,17 @@ Prior to generating a new firmware repository the following prequisites must hav
 
 ---
 - A firmware number should have been raised on MRP as per the firmware numbering system as per **QDC098**.
+
 - You must have already created a github account as per **section 1 of QWI0145**.
+
 - You must have access to the Cursor Controls organisation as per **section 2 QWI0145**.
+
 - You must have git installed on your PC as detailed in **section 5 of QWI0145**.
+
 - It is suggested that you install a GUI based git manager such as [GitHub desktop](https://desktop.github.com/) or [Sourcetree](https://www.sourcetreeapp.com/).
+
 - You must have the relevant IDE and toolchains installed for the microcontroller you're developing for e.g. MPLAB for PIC32 projects.
+
 > [!TIP]
 > You may also wish to install and use alternative text editors such as [VS Code](https://code.visualstudio.com/) and [Notepad++](https://notepad-plus-plus.org/) however this is not a requirement and is left to user preference.
 ---
@@ -37,7 +43,7 @@ Once the above prequisites have been met, follow the steps below to clone the re
 
 7. Using your prefered git client e.g. GitHub desktop or Sourcetree, clone the new repository localy. Immediately create a new `develop` branch and switch to it prior to modifying any files.
 
-> [!IMPORTANT]
+> [!WARNING]
 > As per company policy on firmware development (see QWI0053) changes must not be made directly to the `main` branch of a repository. All changes must be made on the `develop`, or a relevant `feature` branch and peer reviewed before being released to `main`.
 
 
