@@ -7,8 +7,11 @@ When moving to a newer library revision. Getting the correct/latest from GitHub 
 
 ### Moving between V0-V1
 
-- > [!IMPORTANT] Configuration Flag added to the Optical Trackball object. Must be set to true else update functionality shall not run. 'Optical Trackball Object'.configured. (e.g. ```c PCFDevice.objects.opticalTrackball.configured```).
-- > [!TIP] Suggestion is for this to be completed within the ```pcf_device_configure()``` function that is called once on start up as this only has to happen once during runtime (unless the trackball object is reconfigured for any reason).
+> [!IMPORTANT] 
+> Configuration Flag added to the Optical Trackball object. Must be set to true else update functionality shall not run. 'Optical Trackball Object'.configured. (e.g. ```c PCFDevice.objects.opticalTrackball.configured```).
+
+> [!TIP]
+> Suggestion is for this to be completed within the ```pcf_device_configure()``` function that is called once on start up as this only has to happen once during runtime (unless the trackball object is reconfigured for any reason).
 
 - Host controller object added for communication with multi host devices and USB cleaner interface
 
