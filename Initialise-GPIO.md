@@ -2,6 +2,8 @@
 ```C
 pal_gpio_interface_initInterface(*interface, pinNumber, direction, mode, activePolarity, *ancestryVerbose)
 ```
+## Return
+Void
 ## Parameters
 
 | Name | Data Type | Description |

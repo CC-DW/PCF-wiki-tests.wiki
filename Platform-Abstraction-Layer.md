@@ -11,3 +11,5 @@ PAL preamble
 ### I2C Functions
 - [Initialise I2C Master -`pal_i2c_interface_initInterface`](https://github.com/CC-DW/PCF-wiki-tests/wiki/Initialise-I2C-Master)
 - [Initialise I2C Slave -`pal_i2c_interface_initInterfaceSlave`](https://github.com/CC-DW/PCF-wiki-tests/wiki/Initialise-I2C-Slave)
+- [Recieve I2C data from buffer- `pal_i2c_interface_receive_bytes`](https://github.com/CC-DW/PCF-wiki-tests/wiki/I2C-Recieve-Bytes)
+- [Check I2C bytes recieved- `pal_i2c_interface_num_of_received_bytes`](https://github.com/CC-DW/PCF-wiki-tests/wiki/Count-I2C-Bytes-Recieved)

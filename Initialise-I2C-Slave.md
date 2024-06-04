@@ -1,5 +1,7 @@
 ## Description
 Initialises an I2C interface in MCU slave mode.
+## Return
+Void
 ## Syntax
 ```C
 pal_i2c_interface_initInterfaceSlave( *interface, index, slaveAddress, *ancestryVerbose)
